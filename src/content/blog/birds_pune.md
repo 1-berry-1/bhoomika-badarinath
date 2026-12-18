@@ -1,8 +1,8 @@
 ---
-title: "What makes an essay mine"
+title: "Birds of Baner, Pune"
 date: 2026-10-15
 category: "Tech & Science"
-excerpt: "Musings over how AI is changing the way we learn"
+excerpt: "Birds I spotted from my balcony in Pune, and around the house"
 featured: true
 ---
 

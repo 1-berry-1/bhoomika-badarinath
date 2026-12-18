@@ -1,7 +1,7 @@
 ---
 title: "What makes an essay mine"
 date: 2026-10-15
-category: "Insights"
+category: "Tech & Science"
 excerpt: "Musings over how AI is changing the way we learn"
 featured: true
 ---
