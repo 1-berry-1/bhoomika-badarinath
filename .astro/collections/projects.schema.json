@@ -1,0 +1,64 @@
+{
+  "$ref": "#/definitions/projects",
+  "definitions": {
+    "projects": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "period": {
+          "type": "string"
+        },
+        "place": {
+          "type": "string"
+        },
+        "supervisor": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "order": {
+          "type": "number",
+          "default": 10
+        },
+        "featured": {
+          "type": "boolean",
+          "default": false
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "href": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "label",
+              "href"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "$schema": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "period",
+        "place",
+        "summary"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}
