@@ -1,50 +1,39 @@
 ---
-title: "Birds of Baner, Pune"
+title: "What makes an essay mine"
 date: 2026-10-15
 category: "Insights"
-excerpt: "Some birds that I have spotted from my balcony in Pune, and while walking around my home"
+excerpt: "Musings over how AI is changing the way we learn"
 featured: true
 ---
-Green bee-eater
 
-I always see these guys perched upon that one dry tree from the window of my hall. As usual, on the most visually accessible spots, from me and from themselves. I love their flying pattern. Go crazy as soon as they see something, and return to the same spot afterwards, bobbing their tail up and down. I always used to wonder why they are called green bee eaters when they have a blue neck.
-
-Sparrows
-
-Oh they make a lot of noise right in the morning around 6am and in the evening around 7pm. The first to wake up and the last to sleep. I thought parakeets were loud but these guys are a real pain. The worst part, you can't even see them hiding in the bushes.
-
-Rose ringed and Alexandrine parakeet
-
-Lovely huge creatures. They're silly, everything that a borb is. I once saw them bathing, the other time they were tearing apart and eating from a long pod as big as themselves, and making a mess under the tree. If there's a mess of half eaten pods, that's them!
-
-White throated fantail
-
-Cute singing birds. I love the way they move when they sing, and I love their songs too. So cute and unique. They start earlier than the sparrows but aren't as annoying at all. Their fans are super cute.
-
-Greater coucal
-
-Oh this one I always find by the compost, just chilling there. The only bird easy on the eye. I don't have to squint or focus to see it, it's just there I can make out it's features so easily. I love these birds. They can't fly much either because of their size so the whole task is a lot easier.
-
-Red vented bulbul
-
-Well I have nothing to say about these because I don't particularly like the way they look, it's ugly, and they're everywhere! Up on the trees mostly.
-
-Prinias
-
-These cuties (ashy and plain ones) near the scrub area by the coucal. I love thier chirps, the cheeeeeee-.
-
-Square-tailed flying things
-
-Super hard to identify these, they're always flying around, but the flying pattern is very distinct. I've learnt to identify that wherever I go. It's like a swallow flying. Not sure how to explain that, will take some time.
-
-That one tickle's blue flycatcher behind the gym that I got a brief glance at once.
-
-In other areas:
-
-Babblers
-
-Rufous treepie
-
-Robins
-
-Tailor birds
+<p>There has always been something beautiful in writing essays. I start with a topic I know almost nothing about, wander around it, and end up with something I can call my own, whether or not it is the best thing ever written on the subject. That wandering is a form of learning, and I enjoy it. Others have described the same experience: <a href="https://harsh-darji.medium.com/writing-essays-as-a-means-to-learning-6dcd0f3866ee">writing essays as a means to learning</a>.</p>
+<p>What exactly is essay-writing? It can mean summarizing a concept, arguing for or against a claim, comparing theories, or analyzing a text (<a href="https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/index.html">Purdue OWL</a>). It takes longer than an exam, and it tests the ability to gather information, synthesize it, and organize it into something coherent. But it is also a way of communicating thoughts while <em>forming</em> them. The essay is not only the record of my thinking; it is where the thinking happens.</p>
+<p>That is why the arrival of AI in writing matters so much to me. Since ChatGPT launched, generative language models have become part of academic writing: generating ideas, drafting sections, checking grammar, translating, detecting plagiarism, and giving feedback on scripts (<a href="https://www.sciencedirect.com/science/article/pii/S2666374023000717">review</a>). Crudely put, they can produce a finished essay in a few prompts. AI has moved into the very process I value. So the question is not whether students will use it, but what it does to learning when they do.</p>
+<p>Search &quot;How is AI used in essays?&quot; and you will find a wave of articles on the <em>ethical</em> use of AI. The concern behind them is easy to understand. AI can compress hours of thinking into seconds. Why labor over forming an idea, researching, and writing it down when I can paste in the assignment question and polish the first draft? If I do that, I am delegating the thinking to someone else, much as a student might hand an assignment to a friend. Hence the worry that AI is a slippery slope toward a cheating tool, and the popular claim that it is making us dumber (<a href="https://www.bbc.com/future/article/20260417-ai-chatbots-could-be-making-you-stupider">BBC</a>).</p>
+<p>The obvious response is enforcement: detect AI use and penalize it. But this does not work. AI detectors are unreliable and not robust. One well-known study found they misclassify writing by non-native English speakers as AI-generated far more often than writing by native speakers (Liang et al., 2023). Teachers fare no better; studies show they cannot reliably tell AI-generated essays from human ones (<a href="https://www.sciencedirect.com/science/article/pii/S2666920X24000109">ScienceDirect</a>). Worse, AI essays have often been scored <em>higher</em> than student essays, by human and AI graders alike. That is unsurprising: a student is still learning, while the model has already absorbed the material and can pass for a bright one. And students who use AI often earn better grades, although this is a correlation, and stronger students may simply be the ones using it more.</p>
+<p>So policing cannot be the answer. Because detection fails and grades reward the polished product, we have to ask a different question: what is assessment supposed to measure in the first place?</p>
+<p>Before answering, we should be precise about what AI is actually doing to us. The &quot;AI makes us dumber&quot; headline is, at best, premature. There is no conclusive evidence that using AI lowers intelligence. What the research does show is more interesting.</p>
+<p>In a widely discussed 2025 study from MIT (Kosmyna et al., a small preprint of 54 participants), people who wrote essays with ChatGPT showed weaker brain connectivity on EEG than those who wrote unaided. They also struggled to quote from what they had just written, and reported a lower sense of ownership over it. The findings are preliminary and should be treated cautiously. Still, the last result is the one I cannot stop thinking about. These people did not feel the essay&#39;s opinions were truly theirs. The text had their name on it, yet it did not feel like the product of their own learning.</p>
+<p>That suggests the real issue is not intelligence but <strong>ownership</strong>, and ownership comes from effort. The participants who relied on AI did not do what the others did: sit with the question, research, struggle, and commit to a position. This is <em>cognitive offloading</em>, handing a mental task to an external tool.</p>
+<p>But perceived effort does not track intelligence. A task that feels easier does not mean we became less capable, and the AI-assisted essays were indeed scoring well. Something is still off, though. If the essays are better and nothing is proven to be wrong with our minds, why does it feel as if something has been lost?</p>
+<p>A digression helps here. Handheld electronic calculators became widely available in the early 1970s, and within a decade they were cheap and common. They offloaded arithmetic and freed people for higher-order work: modeling, estimating, and understanding why a calculation matters instead of grinding through it.</p>
+<p>Yet calculators are still restricted in many early school exams. The reason is not nostalgia. Children are expected to build fluency with basic arithmetic first, because later concepts rest on it. A student who cannot multiply comfortably gets stuck in algebra, and cannot tell when a calculator&#39;s answer is absurd.</p>
+<p>The lesson is a principle: <strong>offloading is healthy once the foundation exists, and harmful when it replaces the foundation.</strong> The calculator did not make people dumber, but it would have been a disaster to hand it to someone who had never learned what a number does.</p>
+<p>The real question for AI follows: for a college student, is essay writing a <em>foundation</em> skill or a <em>higher-order</em> skill that can safely be offloaded? I will argue it is a foundation, because the essay is the place where a student does the thinking that college exists to train.</p>
+<p>Students engage with AI in different ways, and the principle can sort them.</p>
+<p><strong>Type A</strong> pastes in the assignment question and submits what comes back. Everything is offloaded, including the part that builds understanding. This carries the highest risk and the lowest ownership.</p>
+<p><strong>Type B</strong> starts from the AI&#39;s draft, then analyzes it: tweaking the argument, checking facts, linking real sources, and adding their own ideas. Drafting is offloaded, but evaluation, a genuine thinking skill, is retained. Ownership is not guaranteed, but it is possible.</p>
+<p><strong>Type C</strong> writes the first draft themselves, then uses AI to proofread, check grammar, and give feedback. Polish is offloaded; ideation, research, and argument stay human. This is likely the healthiest pattern.</p>
+<p><strong>Type D</strong> refuses AI on principle and does everything alone. They protect the foundation fully, but they also forgo useful feedback and the skill of working with a tool that will be part of their working lives. Avoiding AI is safe, but not necessarily optimal.</p>
+<p>The pattern is consistent: the more of the <em>thinking</em> a student keeps, the more the essay belongs to them. The more they offload what they have already mastered, such as proofreading and formatting, the more AI helps.</p>
+<p>Exams, assignments, and essays are how teachers check whether a student has learned something. If AI can generate the product, the product no longer proves the learning. Learning, for a student, is not the possession of a finished essay. It is the ability to recall the material, reason with it, defend a position, and apply it to something new.</p>
+<p>Early in education, this means repeated practice to drill in the basics so later work flows. At college, the equivalent is the capacity to form, structure, and defend an argument, and essay writing is where that capacity is trained. If AI replaces that training, it removes exactly what college seeks to develop. Writing <em>with</em> AI, though, can be done in a way that keeps engagement high. The same research suggests that when people think first and use AI afterward, memory and neural activity stay strong. Effort, not abstinence, is the point.</p>
+<p>So a blanket ban is neither enforceable nor necessary. What needs to change is what we assess.</p>
+<p>I began with the pleasure of exploring a topic I knew nothing about and ending up with something I could call my own. That is what is at stake. The worry is not that AI makes us dumber, and the answer is not to fear it as a monster to be controlled. The worry is that it can quietly remove the part of the process where ideas become ours. The essay was never the point; it was the vehicle. What is worth protecting is the journey from not knowing to knowing, and the sense of ownership that comes from having made that journey yourself.</p>
+<h2 id="references">References</h2>
+<ul>
+<li>Darji, H. &quot;Writing essays as a means to learning.&quot; Medium.</li>
+<li>Kosmyna, N., et al. (2025). &quot;Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task.&quot; arXiv preprint.</li>
+<li>Liang, W., et al. (2023). &quot;GPT detectors are biased against non-native English writers.&quot; <em>Patterns</em>.</li>
+<li>Purdue OWL, Essay Writing; ScienceDirect articles and BBC piece as linked above.</li>
+</ul>
