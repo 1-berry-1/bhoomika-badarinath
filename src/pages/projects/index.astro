@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import { getCollection } from 'astro:content';
+import { research } from '../../data/site';
+const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
+---
+<Base title="Projects" description="What I have been exploring and want to explore, and the projects so far.">
+  <section class="wrap section prose">
+    <h1 style="margin-bottom:1rem">What I’m <span class="hl">exploring</span></h1>
+    {research.map((t) => <p>{t}</p>)}
+  </section>
+  <section class="wrap section">
+    <h2 style="margin-bottom:.8rem">Projects</h2>
+    <div class="grid g2">{projects.map((p) => <ProjectCard project={p} />)}</div>
+  </section>
+</Base>

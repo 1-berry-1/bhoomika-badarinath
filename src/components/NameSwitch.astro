@@ -1,0 +1,7 @@
+---
+import { site } from '../data/site';
+---
+<p class="name-switch" aria-label={`${site.name} (${site.nameKannada})`}>
+  <span class="en" aria-hidden="true">{site.name}</span>
+  <span class="kn" lang="kn" aria-hidden="true">{site.nameKannada}</span>
+</p>

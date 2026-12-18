@@ -1,0 +1,38 @@
+<figure class="flow" aria-label="Animation: self-propelled particles aligning with their neighbours, a toy model of active matter">
+  <canvas id="flow"></canvas>
+  <figcaption>Active matter toy model. Move your cursor through it.</figcaption>
+</figure>
+<script>
+  const c = document.getElementById('flow') as HTMLCanvasElement;
+  const ctx = c.getContext('2d')!;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W = 0, H = 0, mx = -999, my = -999;
+  const N = 110, R = 46, SPEED = 1.4, NOISE = 0.5;
+  const fit = () => { const r = c.getBoundingClientRect(); const d = devicePixelRatio || 1; W = r.width; H = r.height; c.width = W * d; c.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); };
+  fit(); addEventListener('resize', fit);
+  c.addEventListener('pointermove', (e) => { const r = c.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; });
+  c.addEventListener('pointerleave', () => { mx = my = -999; });
+  const p = Array.from({ length: N }, () => ({ x: Math.random() * W, y: Math.random() * H, a: Math.random() * 6.283 }));
+  function step() {
+    const next = p.map((q) => {
+      let sx = Math.cos(q.a), sy = Math.sin(q.a);
+      for (const o of p) { const dx = o.x - q.x, dy = o.y - q.y; if (dx * dx + dy * dy < R * R) { sx += Math.cos(o.a); sy += Math.sin(o.a); } }
+      let a = Math.atan2(sy, sx) + (Math.random() - 0.5) * NOISE;
+      const dx = q.x - mx, dy = q.y - my;
+      if (dx * dx + dy * dy < 70 * 70) a = Math.atan2(dy, dx);
+      return a;
+    });
+    p.forEach((q, i) => { q.a = next[i]; q.x = (q.x + Math.cos(q.a) * SPEED + W) % W; q.y = (q.y + Math.sin(q.a) * SPEED + H) % H; });
+  }
+  function draw() {
+    ctx.clearRect(0, 0, W, H);
+    for (const q of p) {
+      const x2 = q.x - Math.cos(q.a) * 12, y2 = q.y - Math.sin(q.a) * 12;
+      ctx.strokeStyle = '#ffd60a'; ctx.lineWidth = 5; ctx.lineCap = 'round';
+      ctx.beginPath(); ctx.moveTo(x2, y2); ctx.lineTo(q.x, q.y); ctx.stroke();
+      ctx.fillStyle = '#1c1b19'; ctx.beginPath(); ctx.arc(q.x, q.y, 2.6, 0, 6.283); ctx.fill();
+    }
+  }
+  if (still) { for (let i = 0; i < 60; i++) step(); draw(); }
+  else { const loop = () => { step(); draw(); requestAnimationFrame(loop); }; loop(); }
+</script>

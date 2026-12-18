@@ -1,0 +1,11 @@
+---
+import { u } from '../data/url';
+const { project } = Astro.props;
+---
+<a class="card" href={u(`projects/${project.id}/`)}>
+  <span class="tag">{project.data.period}</span>
+  <h3>{project.data.title}</h3>
+  <p class="muted small">{project.data.place}</p>
+  <p>{project.data.summary}</p>
+  <span class="cta">Read more</span>
+</a>

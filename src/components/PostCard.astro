@@ -1,0 +1,12 @@
+---
+import { u } from '../data/url';
+const { post } = Astro.props;
+const d = post.data.date.toLocaleDateString('en-GB', { month: 'short', year: 'numeric' });
+---
+<a class="card" href={u(`blog/${post.id}/`)} data-cat={post.data.category}>
+  <span class="tag">{post.data.category}</span>
+  <h3>{post.data.title}</h3>
+  <p class="muted small">{d}</p>
+  <p>{post.data.excerpt}</p>
+  <span class="cta">Read more</span>
+</a>

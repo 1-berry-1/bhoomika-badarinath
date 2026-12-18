@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import { art, site } from '../data/site';
+import { u } from '../data/url';
+const media = ['All', ...new Set(art.map((a) => a.medium))];
+const { instagram, youtube } = site.links;
+---
+<Base title="Selected art" description="Live sketching, digital art, canvas and crochet.">
+  <section class="wrap section">
+    <div class="section-head">
+      <h1>Selected art</h1>
+      <span class="links">
+        {instagram && <a href={instagram}>Instagram</a>}
+        {youtube && <a href={youtube}>YouTube</a>}
+      </span>
+    </div>
+    <div class="tabs" role="group" aria-label="Filter by medium">
+      {media.map((m, i) => <button class="tab" type="button" data-m={m} aria-pressed={i === 0}>{m}</button>)}
+    </div>
+    <div class="masonry">
+      {art.map((a) => (
+        <button type="button" data-medium={a.medium} data-src={u(a.file)} data-title={a.title} aria-label={`View ${a.title}`}>
+          <img src={u(a.file)} alt={a.title} loading="lazy" />
+        </button>
+      ))}
+    </div>
+    <dialog id="lb">
+      <form method="dialog"><button class="tab">Close</button></form>
+      <img id="lb-img" alt="" />
+      <p id="lb-cap" class="muted small" style="text-align:center;margin:.6rem 0 0"></p>
+    </dialog>
+  </section>
+</Base>
+<script>
+  const tabs = document.querySelectorAll<HTMLButtonElement>('.tab[data-m]');
+  const items = document.querySelectorAll<HTMLButtonElement>('.masonry button');
+  tabs.forEach((t) => t.addEventListener('click', () => {
+    tabs.forEach((x) => x.setAttribute('aria-pressed', String(x === t)));
+    items.forEach((i) => (i.hidden = t.dataset.m !== 'All' && i.dataset.medium !== t.dataset.m));
+  }));
+  const lb = document.getElementById('lb') as HTMLDialogElement;
+  const img = document.getElementById('lb-img') as HTMLImageElement;
+  const cap = document.getElementById('lb-cap')!;
+  items.forEach((i) => i.addEventListener('click', () => { img.src = i.dataset.src!; img.alt = i.dataset.title!; cap.textContent = `${i.dataset.title} (${i.dataset.medium})`; lb.showModal(); }));
+  lb.addEventListener('click', (e) => { if (e.target === lb) lb.close(); });
+</script>

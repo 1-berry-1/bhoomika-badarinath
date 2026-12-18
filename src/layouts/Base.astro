@@ -1,0 +1,55 @@
+---
+import '../styles/global.css';
+import { site } from '../data/site';
+import { u } from '../data/url';
+import NameSwitch from '../components/NameSwitch.astro';
+interface Props { title?: string; description?: string }
+const { title, description = site.tagline } = Astro.props;
+const path = Astro.url.pathname.replace(u(), '/').replace(/\/$/, '') || '/';
+const nav = [['/', 'Home'], ['/about', 'About'], ['/projects', 'Projects'], ['/cv', 'CV & Journey'], ['/art', 'Art'], ['/blog', 'Blog']];
+const active = (p: string) => (p === '/' ? path === '/' : path === p || path.startsWith(p + '/'));
+const full = title ? `${title} | ${site.name}` : `${site.name}, physics and biophysics`;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{full}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href={u('favicon.svg')} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Noto+Serif+Kannada:wght@500;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="side">
+        <a class="side-photo" href={u('about/')} aria-label="About me"><img src={u(site.photo)} alt={`Portrait of ${site.name}`} /></a>
+        <NameSwitch />
+        <p class="side-meta">{site.role}<br />{site.focus}</p>
+        <nav aria-label="Main">
+          <ul>{nav.map(([p, l]) => <li><a href={u(p)} aria-current={active(p) ? 'page' : undefined}>{l}</a></li>)}</ul>
+        </nav>
+        <div class="side-links">
+          <a href={site.links.github}>GitHub</a>
+          <a href={site.links.linkedin}>LinkedIn</a>
+          <a href={`mailto:${site.email}`}>Email</a>
+        </div>
+      </aside>
+      <div class="content">
+        <main><slot /></main>
+        <footer>
+          <div class="wrap">
+            <span class="muted">© {new Date().getFullYear()} {site.name}</span>
+            <ul>
+              <li><a href={site.links.github}>GitHub</a></li>
+              <li><a href={site.links.linkedin}>LinkedIn</a></li>
+              <li><a href={`mailto:${site.email}`}>Email</a></li>
+            </ul>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

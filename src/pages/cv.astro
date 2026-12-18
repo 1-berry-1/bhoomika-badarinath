@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import { timeline, skills, activities } from '../data/site';
+import { u } from '../data/url';
+const link = (h: string) => (h.startsWith('http') ? h : u(h));
+---
+<Base title="CV & Journey" description="Academic timeline from school to now, plus CV download.">
+  <section class="wrap section">
+    <div class="section-head">
+      <h1>CV & academic journey</h1>
+      <a class="btn primary" href={u('cv.pdf')} download>Download CV (PDF)</a>
+    </div>
+    <div class="legend muted" style="margin-bottom:.8rem">
+      <span><i style="background:var(--ink)"></i>Study</span>
+      <span><i style="background:var(--yellow)"></i>Research</span>
+      <span><i style="background:var(--line)"></i>Conferences and workshops</span>
+    </div>
+    <div class="tl">
+      {timeline.map((y) => (
+        <div class="tl-row">
+          <div class="tl-year">{y.year}</div>
+          <div class="tl-items">
+            {y.items.map((i) => (
+              <div class="tl-item" data-kind={i.kind}>
+                {i.href ? <a href={link(i.href)}>{i.t}</a> : i.t}
+                <span>{i.d}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap section grid g3">
+    {skills.map((s) => <div class="panel"><h3 style="margin-bottom:.3rem">{s.k}</h3><p class="small" style="margin:0">{s.v}</p></div>)}
+  </section>
+
+  <section class="wrap section">
+    <h2 style="margin-bottom:.8rem">Beyond the lab</h2>
+    <div class="grid g2">
+      {activities.map((a) => {
+        const Tag = a.post ? 'a' : 'div';
+        return (
+          <Tag class="card" href={a.post ? u(`blog/${a.post}/`) : undefined} style="padding:0;overflow:hidden">
+            <img src={u(a.photo)} alt="" loading="lazy" style="aspect-ratio:16/10;object-fit:cover;width:100%;border-bottom:2px solid var(--ink)" />
+            <div style="padding:0 1rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1">
+              <h3>{a.title}</h3>
+              <p class="muted small">{a.role} · {a.when}</p>
+              <p class="small">{a.text}</p>
+              {a.post && <span class="cta small">Read the story</span>}
+            </div>
+          </Tag>
+        );
+      })}
+    </div>
+  </section>
+</Base>

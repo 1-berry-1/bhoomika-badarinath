@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+import { u } from '../data/url';
+---
+<Base title="About" description={site.tagline}>
+  <section class="wrap section">
+    <div class="about">
+      <img src={u(site.photo_main)} alt={`Portrait of ${site.name}`} />
+      <div>
+        <h1>Hello, I’m <span class="hl">Bhoomika</span>.</h1>
+        <div style="margin-top:1rem">{site.about.map((t) => <p>{t}</p>)}</div>
+        <div class="actions">
+          <a class="btn primary" href={`mailto:${site.email}`}>Email me</a>
+          <a class="btn" href={u('cv/')}>CV & journey</a>
+          <a class="btn" href={site.links.linkedin}>LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

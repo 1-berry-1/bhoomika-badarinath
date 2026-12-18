@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import FlowField from '../components/FlowField.astro';
+import PostCard from '../components/PostCard.astro';
+import { getCollection } from 'astro:content';
+import ProjectCard from '../components/ProjectCard.astro';
+import { now, art } from '../data/site';
+import { u } from '../data/url';
+const posts = (await getCollection('blog')).sort((a, b) => +b.data.date - +a.data.date).slice(0, 2);
+const featured = (await getCollection('projects')).filter((p) => p.data.featured).sort((a, b) => a.data.order - b.data.order);
+---
+<Base>
+  <section class="wrap hero">
+    <div>
+      <h1>I study how living systems <span class="hl">organise themselves</span>.</h1>
+      <p class="lede" style="margin-top:.8rem">I’m a physics student at IISER Mohali, drawn to <span class="hl">biophysics</span> and the <span class="hl">emergent, adaptive behaviour</span> of living systems. I also sketch, write and crochet.</p>
+      <div class="actions">
+        <a class="btn primary" href={u('projects/')}>See my projects</a>
+        <a class="btn" href={u('cv/')}>CV & journey</a>
+      </div>
+    </div>
+    <FlowField />
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head"><h2>Highlighted projects</h2><a class="more" href={u('projects/')}>All projects</a></div>
+    <div class="grid g2">
+      {featured.map((p) => <ProjectCard project={p} />)}
+    </div>
+  </section>
+
+  <section class="wrap section grid g2">
+    <div class="panel">
+      <h2 style="margin-bottom:.8rem">Right now</h2>
+      <ul class="nowlist">
+        {now.map((n) => <li><strong>{n.what}</strong>, {n.where}<br /><span class="muted small">{n.note}</span></li>)}
+      </ul>
+    </div>
+    <div>
+      <div class="section-head"><h2>Selected art</h2><a class="more" href={u('art/')}>Gallery</a></div>
+      <div class="thumbs">
+        {art.slice(0, 2).map((a) => <a href={u('art/')} aria-label={a.title}><img src={u(a.file)} alt={a.title} loading="lazy" /></a>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head"><h2>From the blog</h2><a class="more" href={u('blog/')}>All posts</a></div>
+    <div class="grid g2">{posts.map((post) => <PostCard post={post} />)}</div>
+  </section>
+</Base>

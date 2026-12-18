@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('blog')).sort((a, b) => +b.data.date - +a.data.date);
+const cats = ['All', 'Tech & Science', 'Social Theory', 'Fiction', 'Insights'];
+---
+<Base title="Blog" description="Writing on tech and science, social theory, fiction and insights.">
+  <section class="wrap section">
+    <h1>Blog</h1>
+    <div class="tabs" role="group" aria-label="Filter by section" style="margin-top:1rem">
+      {cats.map((c, i) => <button class="tab" type="button" data-c={c} aria-pressed={i === 0}>{c}</button>)}
+    </div>
+    <div class="grid g3" id="posts">
+      {posts.map((p) => <PostCard post={p} />)}
+    </div>
+    <p id="empty" class="muted" hidden>Nothing here yet. Add a markdown file to <code>src/content/blog</code> with this category.</p>
+  </section>
+</Base>
+<script>
+  const tabs = document.querySelectorAll<HTMLButtonElement>('.tab[data-c]');
+  const cards = document.querySelectorAll<HTMLElement>('#posts .card');
+  const empty = document.getElementById('empty')!;
+  const apply = (c: string) => {
+    let n = 0;
+    cards.forEach((k) => { const show = c === 'All' || k.dataset.cat === c; k.hidden = !show; if (show) n++; });
+    tabs.forEach((t) => t.setAttribute('aria-pressed', String(t.dataset.c === c)));
+    empty.hidden = n > 0;
+  };
+  tabs.forEach((t) => t.addEventListener('click', () => { apply(t.dataset.c!); history.replaceState(null, '', t.dataset.c === 'All' ? location.pathname : '#' + encodeURIComponent(t.dataset.c!)); }));
+  const h = decodeURIComponent(location.hash.slice(1)); if (h) apply(h);
+</script>
