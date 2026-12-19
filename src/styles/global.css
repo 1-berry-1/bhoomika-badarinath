@@ -34,10 +34,9 @@ p { margin: 0 0 .8em; }
 /* hero */
 .hero { display: grid; grid-template-columns: 1.15fr .85fr; gap: 2rem; align-items: center; padding-block: clamp(1.5rem, 4vw, 3rem) 1rem; }
 .name-switch { position: relative; display: block; height: 1.25em; font-family: var(--display); font-weight: 700; font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1.25; margin-bottom: .4rem; }
-.name-switch span { position: absolute; inset: 0 auto auto 0; white-space: nowrap; animation: swap 7s infinite; }
-.name-switch .kn { animation-delay: -3.5s; font-weight: 600; }
-@keyframes swap { 0%, 42% { opacity: 1; transform: none; } 50%, 92% { opacity: 0; transform: translateY(-.15em); } 100% { opacity: 1; transform: none; } }
-.lede { font-size: 1.15rem; max-width: 34em; }
+.name-switch span { position: absolute; inset: 0 auto auto 0; white-space: nowrap; opacity: 0; transform: translateY(.15em); transition: opacity .5s, transform .5s; }
+.name-switch span.on { opacity: 1; transform: none; }
+.name-switch span:not(:first-child) { font-weight: 600; }.lede { font-size: 1.15rem; max-width: 34em; }
 .actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.1rem; }
 .btn { display: inline-block; padding: .55rem 1.1rem; border: 2px solid var(--ink); border-radius: 999px; font-weight: 600; text-decoration: none; }
 .btn.primary { background: var(--yellow); }
@@ -106,7 +105,7 @@ dialog form { text-align: right; margin-bottom: .5rem; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .name-switch { height: auto; }
-  .name-switch span { position: static; display: block; animation: none; }
+  .name-switch span { position: static; display: block; opacity: 1; transform: none; transition: none; }
   a.card:hover { transform: none; }
 }
 

@@ -1,8 +1,10 @@
-// Everything you will want to edit lives in this file (plus src/content/blog/*.md).
-
 export const site = {
   name: 'Bhoomika B',
-  nameKannada: 'ಭೂಮಿಕಾ ಬಿ',
+  names: [
+    { text: 'Bhoomika B', lang: 'en' },
+    { text: 'ಭೂಮಿಕಾ ಬಿ', lang: 'kn' },
+    { text: 'भूमिका बी', lang: 'hi' }, 
+  ],
   role: 'BS-MS Physics, IISER Mohali',
   focus: 'Biophysics and experimental physics',
   about: [
@@ -17,26 +19,23 @@ export const site = {
   links: {
     github: 'https://github.com/1-berry-1',
     linkedin: 'https://www.linkedin.com/in/bhoomika-b-83a172283/',
-    instagram: 'https://www.instagram.com/artsy.leibnitz?cnvx=MnBqaG1lZXMwNjFx', // add your Instagram URL to show it on the Art page
-    youtube: 'https://www.youtube.com/@diracscat', // add your YouTube URL to show it on the Art page
+    instagram: 'https://www.instagram.com/artsy.leibnitz?cnvx=MnBqaG1lZXMwNjFx', 
+    youtube: 'https://www.youtube.com/@diracscat', 
   },
 };
 
 export const now = [
   { what: 'BS-MS in Physics', where: 'IISER Mohali', note: 'Term 6, pre-major in Biology & Physics' },
-  { what: 'BS in Data Science', where: 'IIT Madras', note: 'Diploma level, remote' },
   { what: 'Winter school, December 2026', where: 'ICTS-TIFR', note: 'Biological physics' },
-  { what: 'COLD conference, December 2026', where: 'IIT Madras', note: 'Complexity, optimisation, learning and dynamics' },
+  { what: 'Measurement techniques for optical rotation', where: 'IISER Mohali', note: 'Ongoing reading project' },
 ];
 
-// Shown on the Projects page. Rewrite in your own voice.
 export const research = [
   'I’m drawn to the point where a living system does something none of its parts is doing on its own: cells talking to each other in a network, or a crowd of simple things settling into adaptive behaviour. Physics is the language I’d like to use to understand that, which is how I ended up in biophysics.',
   'So far that has meant vesicles, hydrogels and DNA in a soft matter lab, and a century of solar images at an astrophysics institute. On the side I’ve been experimenting with classical lasers and quantum hardware, and I’m curious about quantum optics and quantum electrodynamics.',
   'Next, I want to explore how complex biological interactions and cellular networks give rise to adaptive behaviour, ideally with one foot in experiments and one in theory. I’m still working out where exactly that points.',
 ];
 
-// Timeline, oldest first. kind: study | research | event | people
 export const timeline = [
   { year: '2020', items: [{ kind: 'study', t: 'ICSE, Clarence Public School', d: '94.3%' }] },
   { year: '2022', items: [{ kind: 'study', t: 'Pre-University, Deeksha Centre for Learning', d: 'Karnataka Board, 91.6%' }] },
@@ -51,8 +50,11 @@ export const timeline = [
     { kind: 'event', t: 'Quantum Foundation and Technical Applications Conference', d: 'December', href: 'https://drive.google.com/drive/folders/1Aob-XgkiHZpZoom-ljMNMvOXAc7xpDx4' },
   ] },
   { year: '2026', items: [
-    { kind: 'event', t: 'Arduino: Build, Code, Create, IIT Madras', d: 'September' },
-    { kind: 'event', t: 'Winter Schools: ICTS-TIFR (biological physics), IIT Madras COLD’26, IISc (physics)', d: 'December' },
+    { kind: 'event', t: 'Arduino: Build, Code, Create, IIT Madras (online)', d: 'September' },
+    { kind: 'event', t: 'Winter School: ICTS-TIFR (biological physics)', d: 'December' },
+    { kind: 'event', t: 'IIT Madras COLD’26 (Complexity, Optimization, Learning, Dynamics', d: 'December' },
+    { kind: 'event', t: 'Winter School on Matter, Life and Cosmos, IISc (online)', d: 'December' },
+    { kind: 'research', t:'Survey of measurement techniques for optical rotation, IISER Mohali', d: 'December', href: 'projects/optical-rotation/' },
   ] },
 ];
 
@@ -70,11 +72,12 @@ export const activities = [
 
 export const art = [
   { title: 'Live sketch: market', medium: 'Live sketching', file: 'images/art/art-1.svg' },
-  { title: 'Inter-IISER canvas', medium: 'Canvas', file: 'images/art/art-2.svg' },
+  { title: 'Inter-IISER canvas', medium: 'Canvas', file: 'images/art/iicm-26.jpg' },
   { title: 'Digital study', medium: 'Digital', file: 'images/art/art-3.svg' },
   { title: 'Crochet piece', medium: 'Crochet', file: 'images/art/art-4.svg' },
   { title: 'Campus at dusk', medium: 'Live sketching', file: 'images/art/art-5.svg' },
   { title: 'Magazine cover', medium: 'Digital', file: 'images/art/art-6.svg' },
-  { title: 'Portrait', medium: 'Canvas', file: 'images/art/art-7.svg' },
+  { title: 'Granny', medium: 'Canvas', file: 'images/art/Granny_portrait.jpg' },
+  { title: 'Warrior', medium: 'Canvas', file: 'images/art/Warrior.jpg' },
   { title: 'Granny squares', medium: 'Crochet', file: 'images/art/art-8.svg' },
 ];
