@@ -61,7 +61,7 @@ export const timeline = [
 export const skills = [
   { k: 'Programming', v: 'Python (NumPy, SciPy, Pandas, Biopython, Matplotlib), MATLAB, HTML/CSS, JavaScript, Git, LaTeX' },
   { k: 'Environments', v: 'VS Code, Jupyter, Google Colab, GitHub' },
-  { k: 'Off the clock', v: 'Live sketching, digital art, creative writing, technical blogging, crochet' },
+  { k: 'Off the clock', v: 'Digital art, creative writing, technical blogging, crochet' },
 ];
 
 // Co-curriculars. Set `post` to a blog slug (the file name in src/content/blog) to show a "Read the story" link.
@@ -71,13 +71,11 @@ export const activities = [
 ];
 
 export const art = [
-  { title: 'Live sketch: market', medium: 'Live sketching', file: 'images/art/art-1.svg' },
+  { title: 'Loops and swirls', medium: 'Mehendi', file: 'images/art/mehendi.jpg' },
   { title: 'Inter-IISER canvas', medium: 'Canvas', file: 'images/art/iicm-26.jpg' },
-  { title: 'Digital study', medium: 'Digital', file: 'images/art/art-3.svg' },
-  { title: 'Crochet piece', medium: 'Crochet', file: 'images/art/art-4.svg' },
-  { title: 'Campus at dusk', medium: 'Live sketching', file: 'images/art/art-5.svg' },
-  { title: 'Magazine cover', medium: 'Digital', file: 'images/art/art-6.svg' },
+  { title: 'Shadows and lights - practice', medium: 'Digital', file: 'images/art/angel.png' },
+  { title: 'Tickell\'s blue flycatcher', medium: 'Pencil sketch', file: 'images/art/tickells_blue_flycatcher.jpg' },
+  { title: 'Jellyfish in the deep', medium: 'Digital', file: 'images/art/marine.jpg' },
   { title: 'Granny', medium: 'Canvas', file: 'images/art/Granny_portrait.jpg' },
   { title: 'Warrior', medium: 'Canvas', file: 'images/art/Warrior.jpg' },
-  { title: 'Granny squares', medium: 'Crochet', file: 'images/art/art-8.svg' },
 ];
